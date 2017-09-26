@@ -17,7 +17,13 @@
 
 # Orari
 ### Lista delle lezioni in un giorno
-`GET /lessons/:day`
+`GET /lessons/days/:day`
+
+### Lista delle lezioni che si stanno svolgendo in un giorno ad una certa ora
+`GET /lessons/days/:day/:hour/:minute`
+
+### Lista delle lezioni in un edificio
+`GET /lessons/buildings/:bld`
 
 ### Lista delle lezioni in un'aula
-`GET /lessons/room/:room`
+`GET /lessons/rooms/:room`
